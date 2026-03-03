@@ -3,10 +3,10 @@
 %define __os_install_post %{nil}
 %define debug_package     %{nil}
 
-Name:           ubs-io-boostio
+Name:           ubs-io
 Version:        1.0.0
 Release:        3
-Summary:        BoostIO: High-performance cache acceleration library
+Summary:        ubs-io: High-performance cache acceleration library
 License:        Mulan PSL v2
 Vendor:         Huawei Technologies Co., Ltd
 Source0:        ubs-io.tar.gz
@@ -19,23 +19,23 @@ BuildRequires:  libboundscheck ubs-comm-devel
 Requires:       libboundscheck ubs-comm-lib openssl-libs librados2
 
 %description
-BoostIO is a high-performance cache acceleration library.
+ubs-io is a high-performance cache acceleration library.
 
 %if %{with_cli}
 %package test-tools
-Summary: BoostIO test tools and benchmarks
+Summary: ubs-io test tools and benchmarks
 Requires: %{name} = %{version}-%{release}
 
 %description test-tools
-This package contains test tools, binaries, and configurations for BoostIO.
+This package contains test tools, binaries, and configurations for ubs-io.
 %endif
 
 %package devel
-Summary: Development headers and static libraries for BoostIO
+Summary: Development headers and static libraries for ubs-io
 Requires: %{name} = %{version}-%{release}
 
 %description devel
-Contains header files and development resources for BoostIO.
+Contains header files and development resources for ubs-io.
 
 %prep
 %setup -q -n ubs-io
