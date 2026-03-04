@@ -43,8 +43,10 @@ Contains header files and development resources for ubs-io.
 %build
 cd ubsio-boostio
 %if %{with_cli}
+    dos2unix build.sh
     bash -x build.sh -t release --cli
 %else
+    dos2unix build.sh
     bash -x build.sh -t release
 %endif
 
