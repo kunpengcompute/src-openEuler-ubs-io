@@ -10,7 +10,7 @@ Summary:        ubs-io: High-performance cache acceleration library
 License:        Mulan PSL v2
 Vendor:         Huawei Technologies Co., Ltd
 Source0:        ubs-io.tar.gz
-BuildArch:      aarch64
+BuildArch:      aarch64 x86_64
 
 BuildRequires:  gcc gcc-c++ make cmake maven hostname fuse-devel automake dos2unix
 BuildRequires:  librados-devel libaio-devel libtool numactl-devel libcurl-devel
