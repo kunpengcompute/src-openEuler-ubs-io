@@ -5,7 +5,7 @@
 
 Name:           ubs-io
 Version:        1.0.0
-Release:        5
+Release:        6
 Summary:        ubs-io: High-performance cache acceleration library
 License:        Mulan PSL v2
 Vendor:         Huawei Technologies Co., Ltd
@@ -128,6 +128,9 @@ fi
 rm -rf %{buildroot}
 
 %changelog
+* Tue May 19 2026 xxx <xxx@xxx.com> - 1.0.0-6
+- perf interceptor read and write
+
 * Tue May 12 2026 xxx <xxx@xxx.com> - 1.0.0-5
 - poc for interceptor to dts
 
